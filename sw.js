@@ -1,4 +1,4 @@
-var CACHE = 'learnwithgame-v2';
+var CACHE = 'learnwithgame-v3';
 var FILES = ['./', 'index.html', 'game.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'dp.jpg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
