@@ -376,4 +376,16 @@ function finish(){
 function replay(){startLevel(cur)}
 function playNext(){if(cur<LEVELS.length-1)startLevel(cur+1)}
 renderHome();
-</script></body></html>
+</script>
+<script>
+(function(){try{
+var counted=sessionStorage.getItem('lwg-counted');
+var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
+fetch(url).then(function(r){return r.json()}).then(function(d){
+sessionStorage.setItem('lwg-counted','1');
+var el=document.getElementById('visitor-count');
+if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
+}).catch(function(){});
+}catch(e){}})();
+</script>
+</body></html>

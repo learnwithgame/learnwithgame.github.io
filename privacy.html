@@ -55,7 +55,7 @@ footer a{color:#5b3df0;text-decoration:none;font-weight:600}
 </section>
 
 <div class="card"><h2>Information we collect</h2>
-<p>LearnWithGame does not ask you to create an account and does not collect your name, email address, phone number, or any personal information. There are no sign-up forms on this website.</p></div>
+<p>LearnWithGame does not ask you to create an account and does not collect your name, email address, phone number, or any personal information. There are no sign-up forms on this website. A simple anonymous visit counter records only the total number of visits, without identifying any visitor.</p></div>
 <div class="card"><h2>Game progress on your device</h2>
 <p>Your level progress, stars, and XP are saved only in your own browser or phone using local storage. This data never leaves your device, is not sent to any server, and you can erase it any time by clearing your browser data or uninstalling the app.</p></div>
 <div class="card"><h2>Cookies and advertising</h2>
@@ -72,7 +72,19 @@ footer a{color:#5b3df0;text-decoration:none;font-weight:600}
 <a href="vistas.html">Vistas</a><a href="grammar.html">Grammar</a><a href="about.html">About</a>
 <a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a>
 </div>
-<footer>Created by <b>Shubham Rajwanshi</b> · <a href="https://www.instagram.com/shubham.rajwanshi_/">@shubham.rajwanshi_</a> on Instagram</footer>
+<footer>Created by <b>Shubham Rajwanshi</b> · <a href="https://www.instagram.com/shubham.rajwanshi_/">@shubham.rajwanshi_</a> on Instagram<br><span id="visitor-count" style="font-weight:700;color:#5b3df0"></span></footer>
 </div>
+
+<script>
+(function(){try{
+var counted=sessionStorage.getItem('lwg-counted');
+var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
+fetch(url).then(function(r){return r.json()}).then(function(d){
+sessionStorage.setItem('lwg-counted','1');
+var el=document.getElementById('visitor-count');
+if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
+}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>

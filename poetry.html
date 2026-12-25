@@ -64,7 +64,19 @@ footer a{color:#5b3df0;text-decoration:none;font-weight:600}
 <a href="vistas.html">Vistas</a><a href="grammar.html">Grammar</a><a href="about.html">About</a>
 <a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a>
 </div>
-<footer>Created by <b>Shubham Rajwanshi</b> · <a href="https://www.instagram.com/shubham.rajwanshi_/">@shubham.rajwanshi_</a> on Instagram</footer>
+<footer>Created by <b>Shubham Rajwanshi</b> · <a href="https://www.instagram.com/shubham.rajwanshi_/">@shubham.rajwanshi_</a> on Instagram<br><span id="visitor-count" style="font-weight:700;color:#5b3df0"></span></footer>
 </div>
+
+<script>
+(function(){try{
+var counted=sessionStorage.getItem('lwg-counted');
+var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
+fetch(url).then(function(r){return r.json()}).then(function(d){
+sessionStorage.setItem('lwg-counted','1');
+var el=document.getElementById('visitor-count');
+if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
+}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>

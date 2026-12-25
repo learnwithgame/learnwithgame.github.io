@@ -348,10 +348,22 @@ margin:-46px auto 0;width:max-content;max-width:92%;z-index:3}
   </div>
   <footer>
     <b>LearnWithGame</b> — studying, with a game 💜<br>
-    Created by Shubham Rajwanshi • One level a day, and the board exam gets easy!
+    Created by Shubham Rajwanshi • One level a day, and the board exam gets easy!<br><span id="visitor-count" style="font-weight:700;color:#5b3df0"></span>
   </footer>
 
 </div>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}</script>
+
+<script>
+(function(){try{
+var counted=sessionStorage.getItem('lwg-counted');
+var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
+fetch(url).then(function(r){return r.json()}).then(function(d){
+sessionStorage.setItem('lwg-counted','1');
+var el=document.getElementById('visitor-count');
+if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
+}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>
