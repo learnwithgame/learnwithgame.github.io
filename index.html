@@ -175,6 +175,27 @@ footer a{color:#3d342c;font-weight:700;text-decoration:none}
  .panel{padding:26px 20px}
 }
 </style>
+<style id="bugfix-2026-12-26">
+/* Bugfix 2026-12-26: no horizontal swipe, no dotted lines, no scroll-zoom/tilt shift */
+html,body{overflow-x:clip!important;max-width:100%!important}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video,iframe{max-width:100%}
+.wrap{width:100%}
+.level-map{background-image:none!important;overflow:hidden;max-width:100%}
+.level-map::before,.level-map::after{content:none!important;display:none!important;background-image:none!important}
+body.zoom-init .lvl-row,body.zoom-init .lvl-row.inview{opacity:1!important;transform:none!important;transition:none!important;will-change:auto!important}
+.world{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;transform:none!important}
+.lvl-row{width:100%;max-width:100%}
+.lvl-label{min-width:0;overflow-wrap:break-word}
+.creator{width:100%;max-width:100%}
+.creator .cbtns{flex-wrap:wrap;max-width:100%}
+.creator .cbtns a{max-width:100%}
+@media(max-width:700px){
+ .scard:hover,.step:hover,.card:hover{transform:none!important}
+ .reveal{opacity:1!important;transform:none!important;transition:none!important}
+ .cards{perspective:none!important}
+}
+</style>
 </head>
 <body>
 <div class="wrap">

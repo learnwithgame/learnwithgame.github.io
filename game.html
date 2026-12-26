@@ -382,6 +382,27 @@ h1 em,.hero h1 em,.sec-head h2 em,.world b em{color:#7c3aed!important}
 .np-later{display:block;width:100%;margin-top:11px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:15px;color:#4f4438;background:rgba(255,255,255,.8);border-radius:999px;padding:13px}
 @media(prefers-reduced-motion:reduce){.np-card,.np-emoji{animation:none}}
 </style>
+<style id="bugfix-2026-12-26">
+/* Bugfix 2026-12-26: no horizontal swipe, no dotted lines, no scroll-zoom/tilt shift */
+html,body{overflow-x:clip!important;max-width:100%!important}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video,iframe{max-width:100%}
+.wrap{width:100%}
+.level-map{background-image:none!important;overflow:hidden;max-width:100%}
+.level-map::before,.level-map::after{content:none!important;display:none!important;background-image:none!important}
+body.zoom-init .lvl-row,body.zoom-init .lvl-row.inview{opacity:1!important;transform:none!important;transition:none!important;will-change:auto!important}
+.world{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;transform:none!important}
+.lvl-row{width:100%;max-width:100%}
+.lvl-label{min-width:0;overflow-wrap:break-word}
+.creator{width:100%;max-width:100%}
+.creator .cbtns{flex-wrap:wrap;max-width:100%}
+.creator .cbtns a{max-width:100%}
+@media(max-width:700px){
+ .scard:hover,.step:hover,.card:hover{transform:none!important}
+ .reveal{opacity:1!important;transform:none!important;transition:none!important}
+ .cards{perspective:none!important}
+}
+</style>
 </head><body>
 <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
 <div class="wrap">
@@ -444,7 +465,7 @@ function renderHome(){
   const isCurrent=currentByWorld[l.world]===i;
   const stxt=p?('★'.repeat(starsFor(p.best))+'☆'.repeat(3-starsFor(p.best))):'☆☆☆';
   html+='<div class="lvl-row '+(wi%2===0?'left':'right')+'">';wi++;
-   +'<button type="button" class="lvl-node'+(cleared?' done':(lock?' locked':(isCurrent?' current':'')))+'" onclick="startLevel('+i+')" aria-label="Level '+(i+1)+': '+l.level+'">'+(lock?'<svg class="plock" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="url(#plg)" stroke-width="2.6" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10.5" rx="3" fill="url(#plg)" stroke="#475569" stroke-width=".8"/><circle cx="12" cy="14.6" r="1.9" fill="#334155"/><rect x="11.2" y="15.4" width="1.6" height="2.8" rx=".8" fill="#334155"/></svg>':(i+1))+(cleared?'<span class="tick">✓</span>':'')+'</button>'
+   html+='<button type="button" class="lvl-node'+(cleared?' done':(lock?' locked':(isCurrent?' current':'')))+'" onclick="startLevel('+i+')" aria-label="Level '+(i+1)+': '+l.level+'">'+(lock?'<svg class="plock" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="url(#plg)" stroke-width="2.6" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10.5" rx="3" fill="url(#plg)" stroke="#475569" stroke-width=".8"/><circle cx="12" cy="14.6" r="1.9" fill="#334155"/><rect x="11.2" y="15.4" width="1.6" height="2.8" rx=".8" fill="#334155"/></svg>':(i+1))+(cleared?'<span class="tick">✓</span>':'')+'</button>'
    +'<button type="button" class="lvl-label'+(lock?' locked':'')+'" onclick="startLevel('+i+')">'
    +'<span class="lv">'+l.world+' • Level '+(i+1)+'</span><h3>'+l.level+'</h3>'
    +'<div class="meta"><span><span class="stars">'+stxt+'</span> <span class="best">'+(p?'Best '+p.best+'/10':'10 sawal')+'</span></span>'
