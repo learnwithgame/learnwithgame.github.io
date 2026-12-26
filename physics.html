@@ -562,8 +562,8 @@ if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleStri
 <script>
 (function(){try{
  var ua=navigator.userAgent||'';
- var inApp=location.protocol==='file:'||window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||/;\s*wv\)/.test(ua)||/Android.*Version\/[\d.]+.*Chrome\//.test(ua);
- if(inApp)document.documentElement.classList.add('in-app');
+ var inApp=location.protocol==='file:'||location.href.indexOf('android_asset')>-1||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true||/;\s*wv[;)]/.test(ua)||/Android.*Version\/[\d.]+.*Chrome\//.test(ua)||(document.referrer||'').indexOf('android-app://')===0;
+ if(inApp){document.documentElement.classList.add('in-app');var rm=function(){document.querySelectorAll('.app-download,a[href$=".apk"]').forEach(function(e){e.remove();});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',rm);else rm();}
 }catch(e){}})();
 </script>
 
