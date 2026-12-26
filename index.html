@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#7c3aed">
-<meta name="description" content="LearnWithGame — Class 12 UP Board English Learning Game. Flamingo, Poetry, Vistas, Grammar. 24 levels, 240 questions. Download the free app or play in your browser. Created by Shubham Rajwanshi.">
-<title>LearnWithGame — English Learning Game Download</title>
+<meta name="theme-color" content="#6d4aff">
+<meta name="description" content="LearnWithGame — Class 12 UP Board ke saare subject game style mein: English, Physics, Chemistry, Biology aur Samanya Hindi. 740 important MCQ, free quiz apps download ya browser mein khelo. Created by Shubham Rajwanshi.">
+<title>LearnWithGame — Class 12 UP Board All Subjects Quiz | English, Physics, Chemistry, Biology, Hindi</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LearnWithGame">
-<meta property="og:title" content="LearnWithGame — English Learning Game">
-<meta property="og:description" content="Class 12 UP Board English game — Flamingo, Poetry, Vistas, Grammar. 24 levels, 240 questions. Download the free app or play in your browser. Created by Shubham Rajwanshi.">
+<meta property="og:title" content="LearnWithGame — Class 12 All Subjects Quiz Game">
+<meta property="og:description" content="English, Physics, Chemistry, Biology, Samanya Hindi — Class 12 UP Board ke saare subject, 740 important MCQ, free apps. Created by Shubham Rajwanshi.">
 <meta property="og:url" content="https://learnwithgame.github.io/">
 <meta property="og:image" content="https://learnwithgame.github.io/icon-512.png">
 <meta property="og:image:type" content="image/png">
@@ -17,8 +17,8 @@
 <meta property="og:image:height" content="512">
 <meta property="og:image:alt" content="LearnWithGame logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LearnWithGame — English Learning Game">
-<meta name="twitter:description" content="Class 12 UP Board English game — 24 levels, 240 questions. Download the free app. Created by Shubham Rajwanshi.">
+<meta name="twitter:title" content="LearnWithGame — Class 12 All Subjects Quiz">
+<meta name="twitter:description" content="English, Physics, Chemistry, Biology, Samanya Hindi — 740 important MCQ, free apps. Created by Shubham Rajwanshi.">
 <meta name="twitter:image" content="https://learnwithgame.github.io/icon-512.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -26,353 +26,170 @@
 <link rel="manifest" href="manifest.json">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-:root{--ink:#17142b;--muted:#6f6a8a;--violet:#6d4aff;--violet2:#8b5cf6;--pink:#ff8fb5;--pinkbg:#ffe3ee;--lav:#e9e4ff;--card:rgba(255,255,255,.72);--line:rgba(255,255,255,.85)}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;
-background:
- radial-gradient(620px 420px at 92% -80px,rgba(255,143,181,.55),transparent 65%),
- radial-gradient(560px 420px at -8% 18%,rgba(139,92,246,.35),transparent 65%),
- radial-gradient(520px 380px at 55% 112%,rgba(255,190,210,.5),transparent 65%),
- linear-gradient(155deg,#f1edff 0%,#e7e1ff 38%,#ffe9f2 78%,#fff1f5 100%)}
-@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.wrap{max-width:1160px;margin:0 auto;padding:22px 22px 46px}
-/* nav — glass pill like sample 3 */
-.nav{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;
-padding:9px 10px 9px 14px;box-shadow:0 12px 30px rgba(109,74,255,.12);animation:up .55s both}
+:root{--ink:#17142b;--muted:#6f6a8a;--violet:#6d4aff;--pink:#d63384;--brown:#3b2416;--cream:#fff8ee}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;background:radial-gradient(620px 420px at 92% -80px,rgba(255,143,181,.55),transparent 65%),radial-gradient(560px 420px at -8% 18%,rgba(139,92,246,.35),transparent 65%),linear-gradient(155deg,#f1edff 0%,#e7e1ff 38%,#ffe9f2 78%,#fff1f5 100%)}
+.wrap{max-width:1060px;margin:0 auto;padding:20px 18px 44px}
+.nav{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.85);border-radius:999px;padding:9px 10px 9px 14px;box-shadow:0 12px 30px rgba(109,74,255,.12);flex-wrap:wrap}
 .nav img{width:38px;height:38px;border-radius:12px}
-.brand{font-weight:900;font-size:18px;letter-spacing:-.02em}
-.brand span{color:var(--violet)}
-.nav-links{margin-left:auto;display:flex;gap:22px;font-size:14.5px;font-weight:650;color:#3d3860}
-.nav-links a{color:inherit;text-decoration:none}
-.nav-links a:hover{color:var(--violet)}
-.play{background:#17142b;color:#fff;text-decoration:none;font-weight:800;font-size:14.5px;border-radius:999px;padding:11px 20px;transition:transform .16s}
-.play:hover{transform:translateY(-2px)} .play:active{transform:scale(.96)}
-/* hero — lavender panel like sample 1 + giant type like sample 2 */
-.hero{position:relative;margin-top:20px;border-radius:36px;padding:52px 54px;overflow:hidden;
-background:linear-gradient(120deg,rgba(255,255,255,.88),rgba(233,228,255,.75) 45%,rgba(255,205,226,.85));
-border:1px solid var(--line);box-shadow:0 24px 50px rgba(109,74,255,.16);animation:up .6s .05s both}
-.hero::before{content:"LEARN";position:absolute;right:-8px;top:-38px;font-size:190px;font-weight:900;letter-spacing:-.04em;
-color:transparent;-webkit-text-stroke:2px rgba(109,74,255,.16);pointer-events:none;line-height:1}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.eyebrow{font-size:12.5px;font-weight:850;letter-spacing:.22em;color:var(--violet);text-transform:uppercase}
-h1{margin:14px 0 0;font-size:clamp(44px,6.2vw,74px);line-height:1.02;letter-spacing:-.035em;font-weight:900}
-h1 .grad{background:linear-gradient(92deg,var(--violet),#d63384 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tag{margin:18px 0 0;font-size:clamp(16px,2vw,18.5px);line-height:1.6;color:#45406a;max-width:520px}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:850;font-size:16.5px;border-radius:999px;
-padding:16px 28px;transition:transform .16s,box-shadow .16s}
-.btn:active{transform:scale(.96)}
-.btn-black{background:#17142b;color:#fff;box-shadow:0 14px 28px rgba(23,20,43,.28)}
-.btn-black:hover{transform:translateY(-3px)}
-.btn-glass{background:rgba(255,255,255,.85);color:var(--ink);border:1px solid #fff;box-shadow:0 10px 24px rgba(109,74,255,.14)}
-.btn-glass:hover{transform:translateY(-3px)}
-.social{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;font-weight:700;color:#45406a}
-.social img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2.5px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.18)}
-.social small{display:block;color:var(--muted);font-weight:600}
-/* right glass card — sample 3 */
-.glass{position:relative;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);border-radius:32px;
-padding:30px 26px;text-align:center;box-shadow:0 22px 44px rgba(214,51,132,.16);animation:floaty 4.5s ease-in-out infinite}
-.glass::before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-70px;top:-60px;
-background:radial-gradient(circle at 35% 35%,#ffd3e4,#ff8fb5);opacity:.75;z-index:0}
-.glass>*{position:relative;z-index:1}
-.glass .logo{width:132px;height:132px;border-radius:34px;box-shadow:0 18px 36px rgba(109,74,255,.3)}
-.glass h3{margin:18px 0 4px;font-size:23px;letter-spacing:-.02em}
-.glass p{margin:0;color:var(--muted);font-weight:650;font-size:14.5px;line-height:1.55}
-.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
-.chip{background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:850;box-shadow:0 6px 16px rgba(109,74,255,.13)}
-.chip b{color:var(--violet)}
-.price-chip{position:absolute;left:-16px;bottom:96px;background:#fff;border-radius:16px;padding:10px 14px;text-align:left;
-box-shadow:0 14px 30px rgba(23,20,43,.16);font-size:12.5px;font-weight:700;color:var(--muted);z-index:2}
-.price-chip b{display:block;font-size:16px;color:var(--violet)}
-
-/* top banner — sample 2 STYLE editorial */
-.banner{position:relative;margin-top:20px;border-radius:36px;overflow:hidden;color:#fff8ee;
-background:radial-gradient(700px 420px at 78% 0%,rgba(255,226,196,.35),transparent 60%),linear-gradient(115deg,#241812 0%,#4a3428 42%,#8a6a55 78%,#b08d72 100%);
-box-shadow:0 26px 54px rgba(58,38,26,.35);animation:up .6s .05s both}
-.banner::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,248,238,.35);border-radius:28px;pointer-events:none}
-.giant{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;z-index:0;line-height:.92}
-.giant .g1{display:block;font-family:Georgia,"Times New Roman",serif;font-size:clamp(76px,13vw,176px);font-weight:500;letter-spacing:.04em;color:rgba(255,248,238,.94)}
-.giant .g2{display:block;font-family:Georgia,"Times New Roman",serif;font-size:clamp(52px,9vw,122px);letter-spacing:.14em;color:transparent;-webkit-text-stroke:1.5px rgba(255,248,238,.65)}
-.side-nav{position:absolute;left:34px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:3;
-display:flex;gap:26px;font-size:11.5px;font-weight:750;letter-spacing:.28em;color:rgba(255,248,238,.85)}
-.banner-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:56px 64px 118px 84px;min-height:580px}
-.b-eyebrow{font-size:12.5px;font-weight:850;letter-spacing:.34em;text-transform:uppercase;color:#f3d9bd}
-.banner h1{margin:16px 0 0;font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(46px,5.6vw,76px);line-height:1.04;letter-spacing:.01em}
-.banner h1 em{font-style:italic;color:#ffd9ad}
-.b-tag{margin:20px 0 0;font-size:clamp(15.5px,1.8vw,18px);line-height:1.65;color:rgba(255,248,238,.88);max-width:470px}
-.b-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.btn-cream{background:#fff8ee;color:#2b1c14;box-shadow:0 14px 30px rgba(0,0,0,.3)}
-.btn-cream:hover{transform:translateY(-3px)}
-.btn-glassdark{background:rgba(255,255,255,.14);color:#fff8ee;border:1px solid rgba(255,248,238,.45);backdrop-filter:blur(8px)}
-.btn-glassdark:hover{transform:translateY(-3px)}
-.dp-wrap{position:relative;justify-self:center}
-.dp-arch{width:min(340px,72vw);height:470px;object-fit:cover;border-radius:999px 999px 30px 30px;display:block;
-border:3px solid rgba(255,248,238,.75);box-shadow:0 30px 60px rgba(0,0,0,.42)}
-.dp-card{position:absolute;left:-64px;bottom:38px;background:rgba(255,248,238,.16);border:1px solid rgba(255,248,238,.5);
-backdrop-filter:blur(12px);border-radius:22px;padding:16px 20px;box-shadow:0 18px 38px rgba(0,0,0,.28)}
-.dp-card small{display:block;font-size:11px;font-weight:850;letter-spacing:.24em;text-transform:uppercase;color:#f3d9bd}
-.dp-card b{display:block;font-family:Georgia,serif;font-weight:500;font-size:22px;margin-top:5px}
-.dp-card span{font-size:13px;color:rgba(255,248,238,.85);font-weight:650}
-.glass-strip{position:absolute;z-index:3;left:84px;right:64px;bottom:30px;display:grid;grid-template-columns:repeat(4,1fr);
-background:rgba(255,248,238,.13);border:1px solid rgba(255,248,238,.42);backdrop-filter:blur(14px);border-radius:24px;overflow:hidden}
-.glass-strip div{padding:16px 20px;border-right:1px solid rgba(255,248,238,.22)}
-.glass-strip div:last-child{border-right:0}
-.glass-strip b{display:block;font-size:19px}
-.glass-strip span{font-size:12.5px;color:rgba(255,248,238,.82);font-weight:650}
-@media(max-width:920px){
- .side-nav{display:none}
- .banner-grid{grid-template-columns:1fr;padding:44px 30px 150px;text-align:center;min-height:0}
- .b-tag{margin-left:auto;margin-right:auto}.b-cta{justify-content:center}
- .dp-arch{height:400px}.dp-card{left:50%;transform:translateX(-50%);bottom:-24px;width:max-content;max-width:92vw}
- .glass-strip{left:22px;right:22px;bottom:22px;grid-template-columns:1fr 1fr}
- .glass-strip div{padding:12px 16px}
- .giant{top:30%}
-}
-
-/* trust strip — sample 1 */
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
-.trust div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px;animation:up .6s both}
-.trust b{display:block;font-size:15.5px;margin-bottom:3px}
-.trust span{font-size:13px;color:var(--muted);font-weight:600;line-height:1.45;display:block}
-.trust .ic{display:inline-flex;width:34px;height:34px;border-radius:11px;background:var(--lav);align-items:center;justify-content:center;font-size:17px;margin-bottom:10px}
-/* category cards — sample 1 shop by category */
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin:42px 4px 18px}
-.sec-head h2{margin:0;font-size:clamp(26px,3.4vw,36px);letter-spacing:-.03em;font-weight:900}
-.sec-head a{color:var(--violet);font-weight:800;text-decoration:none;font-size:14.5px}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cat{background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:28px;padding:16px;text-decoration:none;color:inherit;
-box-shadow:0 14px 30px rgba(109,74,255,.09);transition:transform .18s,box-shadow .18s;animation:up .6s both}
-.cat:hover{transform:translateY(-5px);box-shadow:0 22px 40px rgba(109,74,255,.16)}
-.cat .art{height:128px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:56px;margin-bottom:16px}
-.a1{background:linear-gradient(140deg,#e9e4ff,#d9ccff)} .a2{background:linear-gradient(140deg,#ffe3ee,#ffc7da)}
-.a3{background:linear-gradient(140deg,#e0f2fe,#bae6fd)} .a4{background:linear-gradient(140deg,#fef3c7,#fde68a)}
-.cat b{font-size:18px;display:block;letter-spacing:-.01em}
-.cat span{color:var(--muted);font-size:13.5px;font-weight:650}
-.cat .go{margin-top:14px;display:flex;justify-content:space-between;align-items:center;font-weight:850;font-size:14px;color:var(--violet)}
-.cat .go i{font-style:normal;background:#17142b;color:#fff;width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
-/* black card + install — sample 3 references card */
-.cols{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;margin-top:16px}
-.black{background:#17142b;color:#fff;border-radius:32px;padding:34px 36px;position:relative;overflow:hidden;animation:up .6s both}
-.black::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-90px;bottom:-110px;
-background:radial-gradient(circle at 35% 35%,#ff8fb5,#6d4aff);opacity:.55}
-.black h2{margin:0;font-size:clamp(26px,3.2vw,34px);letter-spacing:-.03em;line-height:1.15;position:relative;z-index:1}
-.black p{color:#cfc9ec;line-height:1.65;font-size:15.5px;position:relative;z-index:1;max-width:430px}
-.creator{display:flex;align-items:center;gap:14px;margin-top:24px;position:relative;z-index:1}
-.creator img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2.5px solid #fff}
-.creator b{display:block;font-size:17px}
-.creator span{color:#b7b0dd;font-size:13.5px;font-weight:650}
-.creator a{margin-left:auto;background:#fff;color:#17142b;text-decoration:none;font-weight:850;font-size:14px;
-border-radius:999px;padding:11px 18px;transition:transform .16s}
-.creator a:hover{transform:translateY(-2px)}
-.install{background:rgba(255,255,255,.6);border:1px solid var(--line);border-radius:32px;padding:34px 36px;animation:up .6s .08s both}
-.install h2{margin:0 0 18px;font-size:24px;letter-spacing:-.02em}
-.install ol{margin:0;padding:0;list-style:none;counter-reset:step}
-.install li{counter-increment:step;position:relative;padding:0 0 16px 46px;line-height:1.55;font-size:15px;color:#3d3860}
-.install li::before{content:counter(step);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;
-background:linear-gradient(140deg,var(--violet),#d63384);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:14px}
-.install li:last-child{padding-bottom:0}
-footer{text-align:center;margin-top:42px;color:var(--muted);font-size:14px;font-weight:650;line-height:1.8}
-footer b{color:var(--ink)}
-@media(max-width:920px){
- .hero{padding:38px 30px}.hero-grid{grid-template-columns:1fr;gap:34px}.glass{max-width:420px;margin:0 auto;width:100%}
- .trust{grid-template-columns:1fr 1fr}.cats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}
- .nav-links{display:none}.hero::before{font-size:120px;top:-22px}
-}
-@media(max-width:560px){
- .wrap{padding:16px 14px 38px}.hero{padding:30px 22px;border-radius:30px}
- .cta .btn{flex:1;justify-content:center;padding:15px 14px;font-size:15.5px}
- .cats{gap:12px}.cat{padding:12px;border-radius:24px}.cat .art{height:96px;font-size:44px}
- .black,.install{padding:26px 24px}.price-chip{left:6px}
-}
-@media(prefers-reduced-motion:reduce){.nav,.hero,.glass,.trust div,.cat,.black,.install{animation:none}}
-
-/* fix: landscape banner, no word overlap + insta pill */
-.giant{left:auto;right:0;top:50%;transform:translateY(-50%);width:47%}
-.giant .g1{font-size:clamp(52px,7.6vw,118px);white-space:nowrap}
-.giant .g2{font-size:clamp(36px,5.2vw,80px);white-space:nowrap}
-.banner-grid{grid-template-columns:1fr .82fr}
-.banner h1,.b-tag{text-shadow:0 2px 18px rgba(36,24,18,.4)}
-.insta-pill{display:inline-flex;align-items:center;gap:11px;margin-top:22px;text-decoration:none;color:#fff8ee;
-background:rgba(255,248,238,.13);border:1px solid rgba(255,248,238,.45);backdrop-filter:blur(10px);
-border-radius:999px;padding:8px 20px 8px 9px;font-weight:800;font-size:15px;transition:transform .16s}
-.insta-pill:hover{transform:translateY(-2px)} .insta-pill:active{transform:scale(.96)}
-.insta-pill svg{width:32px;height:32px;flex:0 0 32px}
-.insta-pill small{display:block;font-size:11.5px;font-weight:650;color:rgba(255,248,238,.78);text-align:left}
-@media(max-width:920px){
- .giant{left:50%;right:auto;top:auto;bottom:248px;transform:translateX(-50%);width:100%;opacity:.5}
- .giant .g1{font-size:14.5vw}
- .giant .g2{font-size:9.5vw}
- .banner-grid{padding:40px 26px 26px;gap:46px}
- .dp-arch{height:360px;width:min(300px,78vw)}
- .dp-card{bottom:-26px}
- .glass-strip{position:relative;left:auto;right:auto;bottom:auto;margin:46px 22px 24px}
- .insta-pill{margin-top:20px}
-}
-
-/* FINAL banner fix: simple flow layout, nothing floating over text */
-.side-nav{display:none!important}
-.giant{left:50%!important;right:auto!important;top:2px!important;bottom:auto!important;transform:translateX(-50%)!important;
-width:100%!important;opacity:.12!important;z-index:0!important}
-.giant .g1{font-size:clamp(54px,10vw,132px)!important;white-space:nowrap}
-.giant .g2{display:none!important}
-.banner-grid{grid-template-columns:1.05fr .95fr!important;padding:52px 56px 10px!important;min-height:0!important;gap:36px!important;align-items:center!important}
-.dp-wrap{justify-self:center;text-align:center}
-.dp-arch{width:320px!important;height:420px!important;margin:0 auto;object-position:center 28%}
-.dp-card{position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;
-margin:-46px auto 0;width:max-content;max-width:92%;z-index:3}
-.glass-strip{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;margin:34px 56px 42px!important}
-@media(max-width:920px){
- .banner-grid{grid-template-columns:1fr!important;padding:38px 24px 6px!important;gap:36px!important;text-align:center}
- .banner h1{font-size:clamp(40px,11vw,54px)}
- .b-tag{margin-left:auto;margin-right:auto}
- .b-cta{flex-direction:column;align-items:stretch}
- .b-cta .btn{justify-content:center}
- .insta-pill{justify-content:center}
- .dp-arch{width:min(280px,76vw)!important;height:340px!important}
- .glass-strip{margin:30px 20px 26px!important;grid-template-columns:1fr 1fr!important}
- .giant .g1{font-size:16vw!important}
-}
-
-.cat .art svg{width:62px;height:62px;filter:drop-shadow(0 8px 14px rgba(23,20,43,.18))}
-.a1{color:#c2185b}.a2{color:#6d4aff}.a3{color:#0d9488}.a4{color:#ea580c}
+.brand{font-weight:900;font-size:18px}.brand span{color:var(--violet)}
+.nav .links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.nav .links a{color:var(--ink);text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:10px 16px;background:rgba(255,255,255,.8);border:1px solid #e6defa}
+.nav .links a.dark{background:#17142b;color:#fff;border-color:#17142b}
+.hero{margin-top:18px;border-radius:34px;padding:42px 40px;color:var(--cream);background:linear-gradient(125deg,#2e1a0e,#4a2c17 55%,#6b3f1d);box-shadow:0 24px 50px rgba(59,36,22,.35)}
+.eyebrow{font-size:12.5px;font-weight:850;letter-spacing:.22em;text-transform:uppercase;color:#f3c98b}
+h1{margin:12px 0 0;font-size:clamp(34px,6vw,58px);line-height:1.1;font-weight:900}
+h1 em{font-style:normal;color:#f3c98b}
+.tag{margin:16px 0 0;font-size:17px;line-height:1.65;color:rgba(255,248,238,.9);max-width:680px}
+.creator{display:flex;align-items:center;gap:16px;margin-top:26px;flex-wrap:wrap}
+.creator img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,248,238,.7)}
+.creator .who b{display:block;font-size:20px}
+.creator .who span{color:rgba(255,248,238,.85);font-size:14.5px;font-weight:650}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:850;font-size:16px;border-radius:999px;padding:15px 26px}
+.btn-cream{background:var(--cream);color:var(--brown)}
+.btn-glass{background:rgba(255,248,238,.14);color:var(--cream);border:1px solid rgba(255,248,238,.45)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.stats div{background:rgba(255,248,238,.12);border:1px solid rgba(255,248,238,.3);border-radius:20px;padding:16px 10px;text-align:center}
+.stats b{display:block;font-size:20px}.stats span{font-size:13px;color:rgba(255,248,238,.85)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin:36px 2px 16px;flex-wrap:wrap}
+.sec-head h2{margin:0;font-size:clamp(24px,4vw,34px);font-weight:900}
+.sec-head span{color:var(--muted);font-weight:700;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.92);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(109,74,255,.13)}
+.card .icon{width:64px;height:64px;border-radius:19px;display:flex;align-items:center;justify-content:center;color:#fff}
+.card .icon svg{width:36px;height:36px}
+.card h3{margin:16px 0 4px;font-size:23px}
+.card .sub{color:var(--muted);font-size:14.5px;font-weight:650;line-height:1.55}
+.card .meta{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.pill{background:#efe7ff;color:#5b3df0;font-weight:800;font-size:12.5px;border-radius:999px;padding:6px 12px}
+.card .row{display:flex;gap:10px;flex-wrap:wrap}
+.card .row a{flex:1;text-align:center;text-decoration:none;font-weight:850;font-size:15px;border-radius:999px;padding:13px 10px;min-width:130px}
+.play{background:#17142b;color:#fff}
+.dl{background:#fff;color:var(--ink);border:2px solid #e6defa}
+.panel{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.95);border-radius:30px;padding:30px;box-shadow:0 20px 44px rgba(109,74,255,.15);margin-top:18px}
+.panel h2{margin:0 0 8px;font-size:clamp(22px,4vw,30px)}
+.panel p{color:#4b4361;line-height:1.65;margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.step{background:rgba(255,255,255,.85);border:1px solid #eee6ff;border-radius:22px;padding:20px}
+.step b.num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff;font-size:17px}
+.step h3{margin:12px 0 4px;font-size:17px}
+.step p{margin:0;font-size:14.5px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.links a{background:rgba(255,255,255,.8);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+footer{text-align:center;color:#7a7194;font-size:14px;margin-top:34px;line-height:1.8}
+@media(max-width:640px){.hero{padding:32px 22px}.stats{grid-template-columns:repeat(2,1fr)}.panel{padding:24px 20px}.nav .links{margin-left:0}}
 </style>
 </head>
 <body>
 <div class="wrap">
-
   <nav class="nav">
     <img src="icon-192.png" alt="LearnWithGame logo">
     <div class="brand">Learn<span>With</span>Game</div>
-    <div class="nav-links">
-      <a href="#levels">Levels</a><a href="physics.html">Physics</a><a href="#install">Install</a><a href="#creator">Creator</a>
+    <div class="links">
+      <a href="#subjects">Subjects</a>
+      <a href="#install">App Download</a>
+      <a class="dark" href="https://www.instagram.com/learnwithgame.github.io/" target="_blank" rel="noopener">Instagram</a>
     </div>
-    <a class="play" href="game.html">Play Now →</a>
   </nav>
-
-  <section class="banner">
-    <div class="giant" aria-hidden="true"><span class="g1">SHUBHAM</span><span class="g2">RAJWANSHI</span></div>
-    <div class="side-nav"><span>HOME</span><span>LEVELS</span><span>INSTALL</span><span>CREATOR</span></div>
-    <div class="banner-grid">
-      <div>
-        <div class="b-eyebrow">Created by</div>
-        <h1>Shubham<br><em>Rajwanshi</em></h1>
-        <p class="b-tag">LearnWithGame — Class 12 UP Board English, learned through a game.
-        Flamingo, Poetry, Vistas and Grammar, with every answer explained in simple Roman Hindi.</p>
-        <div class="b-cta">
-          <a class="btn btn-cream" href="learnwithgame.apk" download>Download the App →</a>
-          <a class="btn btn-glassdark" href="game.html">▶ Play in Browser</a>
-        </div>
-        <a class="insta-pill" href="https://www.instagram.com/shubham.rajwanshi_/" target="_blank" rel="noopener" aria-label="Follow Shubham Rajwanshi on Instagram">
-          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <defs><linearGradient id="igg2" x1="0" y1="48" x2="48" y2="0" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/>
-              <stop offset=".6" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/>
-              <stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs>
-            <rect x="3" y="3" width="42" height="42" rx="12" fill="url(#igg2)"/>
-            <rect x="10" y="10" width="28" height="28" rx="8.5" fill="none" stroke="#fff" stroke-width="3.2"/>
-            <circle cx="24" cy="24" r="6.6" fill="none" stroke="#fff" stroke-width="3.2"/>
-            <circle cx="33.4" cy="14.6" r="2.3" fill="#fff"/>
-          </svg>
-          <span><small>Follow on Instagram</small>@shubham.rajwanshi_</span>
-        </a>
-      </div>
-      <div class="dp-wrap">
-        <img class="dp-arch" src="dp.jpg" alt="Shubham Rajwanshi">
-        <div class="dp-card">
-          <small>Created by</small>
-          <b>Shubham Rajwanshi</b>
-          <span>@shubham.rajwanshi_</span>
-        </div>
-      </div>
+  <header class="hero">
+    <div class="eyebrow">Class 12 UP Board • Saare Subject • Free</div>
+    <h1>Padhai ab <em>game</em> style mein!</h1>
+    <p class="tag">English, Physics, Chemistry, Biology aur Samanya Hindi — Class 12 ke saare subject ek hi jagah. Har chapter ke important MCQ khelo, score banao, aur board exam ki taiyaari mazedaar banao.</p>
+    <div class="creator">
+      <img src="dp.jpg" alt="Shubham Rajwanshi">
+      <div class="who"><b>Created by Shubham Rajwanshi</b><span>Hindi-medium students ke liye, ek student ke dwara</span></div>
     </div>
-    <div class="glass-strip">
-      <div><b>24 Levels</b><span>Flamingo to Grammar</span></div>
-      <div><b>240 Questions</b><span>10 in every level</span></div>
-      <div><b>Free App</b><span>No charges, ever</span></div>
-      <div><b>Works Offline</b><span>Play without internet</span></div>
+    <div class="cta">
+      <a class="btn btn-cream" href="#subjects">Subject Chuno, Khelna Shuru Karo</a>
+      <a class="btn btn-glass" href="https://www.instagram.com/shubham.rajwanshi_/" target="_blank" rel="noopener">@shubham.rajwanshi_ Follow Karo</a>
     </div>
-  </section>
-
-  <section class="trust">
-    <div><span class="ic">⬇️</span><b>Free Download</b><span>Full Android app, no charges</span></div>
-    <div><span class="ic">📴</span><b>Works Offline</b><span>Install once, play without internet</span></div>
-    <div><span class="ic">💬</span><b>Roman Hindi Answers</b><span>Easy explanations for Hindi-medium students</span></div>
-    <div><span class="ic">⭐</span><b>Stars + XP</b><span>Progress stays saved on your phone</span></div>
-  </section>
-
-  <div class="sec-head" id="levels">
-    <h2>Play by Category</h2>
-    <a href="game.html">View All →</a>
+    <div class="stats">
+      <div><b>5</b><span>Subject</span></div>
+      <div><b>740</b><span>Important MCQ</span></div>
+      <div><b>74</b><span>Chapter / Level</span></div>
+      <div><b>FREE</b><span>App + Browser</span></div>
+    </div>
+  </header>
+  <div class="sec-head" id="subjects"><h2>Apna Subject Chuno</h2><span>Browser mein khelo ya app download karo</span></div>
+  <div class="grid">
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#6d4aff,#d63384)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+      <h3>English</h3>
+      <div class="sub">Flamingo, Poetry, Vistas aur Grammar — level by level game, har category ka pehla level khula.</div>
+      <div class="meta"><span class="pill">24 Level</span><span class="pill">240 MCQ</span><span class="pill">Roman Hindi vyakhya</span></div>
+      <div class="row"><a class="play" href="game.html">Khelo</a><a class="dl" href="learnwithgame.apk" download>App Download</a></div>
+    </section>
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#2563eb,#7c3aed)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg></div>
+      <h3>Physics</h3>
+      <div class="sub">Saare 14 chapter, board-pattern important MCQ Hindi vyakhya ke saath. Saare chapter khule.</div>
+      <div class="meta"><span class="pill">14 Chapter</span><span class="pill">140 MCQ</span><span class="pill">Hindi medium</span></div>
+      <div class="row"><a class="play" href="physics.html">Khelo</a><a class="dl" href="learnwithgame-physics.apk" download>App Download</a></div>
+    </section>
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#0d9488,#16a34a)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6.3L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9.3V3"/><path d="M7.5 15h9"/></svg></div>
+      <h3>Chemistry</h3>
+      <div class="sub">Saare 11 chapter — numerical, named reaction aur important concept, Hindi vyakhya ke saath.</div>
+      <div class="meta"><span class="pill">11 Chapter</span><span class="pill">110 MCQ</span><span class="pill">Hindi medium</span></div>
+      <div class="row"><a class="play" href="chemistry.html">Khelo</a><a class="dl" href="learnwithgame-chemistry.apk" download>App Download</a></div>
+    </section>
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#16a34a,#65a30d)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 12-10 1 8-1 14-5 17z"/><path d="M4 21c4-6 8-10 13-13"/></svg></div>
+      <h3>Biology</h3>
+      <div class="sub">Saare 13 chapter — board aur NEET important MCQ, diagram wale sawal shabdon mein.</div>
+      <div class="meta"><span class="pill">13 Chapter</span><span class="pill">130 MCQ</span><span class="pill">Hindi medium</span></div>
+      <div class="row"><a class="play" href="biology.html">Khelo</a><a class="dl" href="learnwithgame-biology.apk" download>App Download</a></div>
+    </section>
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#ea580c,#d63384)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6-1.5 10 .5 4-2 7-2 10-.5v14c-3-1.5-6-1.5-10 .5-4-2-7-2-10-.5z"/><path d="M12 5.5v14"/></svg></div>
+      <h3>Samanya Hindi</h3>
+      <div class="sub">गद्य, पद्य, संस्कृत और व्याकरण — UP Board Samanya Hindi ke important MCQ.</div>
+      <div class="meta"><span class="pill">12 Khand</span><span class="pill">120 MCQ</span><span class="pill">UP Board</span></div>
+      <div class="row"><a class="play" href="hindi.html">Khelo</a><a class="dl" href="learnwithgame-hindi.apk" download>App Download</a></div>
+    </section>
+    <section class="card">
+      <div class="icon" style="background:linear-gradient(135deg,#3b2416,#6b3f1d)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"/></svg></div>
+      <h3>Roz Ek Chapter</h3>
+      <div class="sub">Padhai mein man nahi lagta? Roz sirf ek chapter ke 10 sawal khelo — 5 minute mein revision ho jayega.</div>
+      <div class="meta"><span class="pill">5 minute roz</span><span class="pill">Score + Stars</span></div>
+      <div class="row"><a class="play" href="#subjects">Aaj Ka Chapter Chuno</a></div>
+    </section>
   </div>
-  <section class="cats">
-    <a class="cat" href="game.html"><div class="art a1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-4.6-2.2-8-2.2v13.4c3.4 0 6 .6 8 2.2 2-1.6 4.6-2.2 8-2.2V3.8c-3.4 0-6 .6-8 2.2z"/><path d="M12 6v13.4"/></svg></div><b>Flamingo</b><span>8 chapters • 80 questions</span>
-      <div class="go">Start Level <i>→</i></div></a>
-    <a class="cat" href="game.html"><div class="art a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18.2V6l10-2.2v11.4"/><circle cx="6.4" cy="18.2" r="2.6"/><circle cx="16.4" cy="15.2" r="2.6"/></svg></div><b>Poetry</b><span>5 poems • 50 questions</span>
-      <div class="go">Start Level <i>→</i></div></a>
-    <a class="cat" href="game.html"><div class="art a3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.4 2.5 3.6 5.5 3.6 8.6s-1.2 6.1-3.6 8.6c-2.4-2.5-3.6-5.5-3.6-8.6s1.2-6.1 3.6-8.6z"/></svg></div><b>Vistas</b><span>6 chapters • 60 questions</span>
-      <div class="go">Start Level <i>→</i></div></a>
-    <a class="cat" href="game.html"><div class="art a4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 3.8 4.8 7.2 4.8 10.6L12 21l-4.8-7.4C7.2 10.2 9 6.8 12 3z"/><circle cx="12" cy="12.6" r="1.7"/><path d="M12 14.3V21"/></svg></div><b>Grammar</b><span>5 levels • 50 questions</span>
-      <div class="go">Start Level <i>→</i></div></a>
-  </section>
-
-
-  <div class="sec-head" id="physics">
-    <h2>Physics Quiz — Class 12</h2>
-    <a href="physics.html">Play Now →</a>
-  </div>
-  <section style="background:linear-gradient(125deg,#2e1a0e,#4a2c17 55%,#6b3f1d);border-radius:32px;padding:34px 32px;color:#fff8ee;box-shadow:0 22px 46px rgba(59,36,22,.32)">
-    <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
-      <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="#f3c98b" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="1.8" fill="#f3c98b" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg>
-      <div style="flex:1;min-width:240px">
-        <b style="font-size:24px;line-height:1.3">Saare 14 chapter, 140 important MCQ</b>
-        <p style="margin:8px 0 0;line-height:1.65;color:rgba(255,248,238,.88);font-size:16px">UP Board Physics ke har chapter mein 10 board-important sawaal, har jawab ki aasan Hindi vyakhya ke saath. Optics, Electrostatics, Diode — sab cover.</p>
-      </div>
-    </div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
-      <a href="physics.html" style="background:#fff8ee;color:#3b2416;text-decoration:none;font-weight:850;font-size:16px;border-radius:999px;padding:15px 26px">Physics Khelo →</a>
-      <a href="learnwithgame-physics.apk" download style="background:rgba(255,248,238,.14);color:#fff8ee;border:1px solid rgba(255,248,238,.45);text-decoration:none;font-weight:850;font-size:16px;border-radius:999px;padding:15px 26px">Physics App Download</a>
+  <section class="panel" id="install">
+    <h2>App Download Karo — Offline Bhi Chalega</h2>
+    <p>Har subject ka alag halka app hai. Upar apne subject ke card se <b>App Download</b> dabao, ya browser mein hi khelo — dono free hain.</p>
+    <div class="steps">
+      <div class="step"><b class="num">1</b><h3>Subject chuno</h3><p>English, Physics, Chemistry, Biology ya Samanya Hindi — jo padhna hai woh chuno.</p></div>
+      <div class="step"><b class="num">2</b><h3>App download karo</h3><p>Card par App Download dabao. Chhota sa app hai, phone mein jaldi install ho jata hai.</p></div>
+      <div class="step"><b class="num">3</b><h3>Roz khelo, score badhao</h3><p>Har chapter ke 10 sawal, turant vyakhya, stars aur best score save.</p></div>
     </div>
   </section>
-
-  <section class="cols">
-    <div class="black" id="creator">
-      <h2>Made for Hindi-medium students.</h2>
-      <p>10 questions in every level, 6 correct answers clear it. Questions and options
-      shuffle on every replay — perfect revision for pre-boards and board exams.</p>
-      <div class="creator">
-        <img src="dp.jpg" alt="Shubham Rajwanshi">
-        <div><b>Shubham Rajwanshi</b><span>Creator • @shubham.rajwanshi_</span></div>
-        <a href="https://www.instagram.com/shubham.rajwanshi_/" target="_blank" rel="noopener">Follow</a>
-      </div>
-    </div>
-    <div class="install" id="install">
-      <h2>Install in 2 minutes</h2>
-      <ol>
-        <li>Tap <b>Download the App</b> above.</li>
-        <li>Open the downloaded file.</li>
-        <li>If asked, allow <b>"Install from this browser"</b> — normal, as the app is not from the Play Store.</li>
-        <li>Tap <b>Install</b>, then <b>Open</b> — and start playing!</li>
-      </ol>
+  <section class="panel">
+    <h2>English Important Questions — Padho Bhi</h2>
+    <p>Game ke saath-saath chapter-wise important questions aur grammar rules bhi padho:</p>
+    <div class="links">
+      <a href="flamingo.html">Flamingo Important Questions</a>
+      <a href="poetry.html">Poetry Important Questions</a>
+      <a href="vistas.html">Vistas Important Questions</a>
+      <a href="grammar.html">Grammar Rules</a>
     </div>
   </section>
-
-  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 6px">
-    <a href="flamingo.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Flamingo Questions</a>
-    <a href="poetry.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Poetry Questions</a>
-    <a href="vistas.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Vistas Questions</a>
-    <a href="grammar.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Grammar Rules</a>
-    <a href="about.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">About</a>
-    <a href="contact.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Contact</a>
-    <a href="privacy.html" style="background:rgba(255,255,255,.75);border:1px solid #e6defa;color:#3d2f6e;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px">Privacy Policy</a>
-  </div>
+  <section class="panel">
+    <h2>Made for Hindi-medium students</h2>
+    <p>LearnWithGame Class 12 UP Board ke Hindi-medium students ke liye banaya gaya hai. English game mein Roman Hindi vyakhya hai, aur Physics, Chemistry, Biology, Samanya Hindi ke sawal aasan Hindi mein hain — taaki ratta nahi, samajh aaye.</p>
+    <div class="links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://www.instagram.com/learnwithgame.github.io/" target="_blank" rel="noopener">Instagram @learnwithgame.github.io</a>
+    </div>
+  </section>
   <footer>
-    <b>LearnWithGame</b> — studying, with a game 💜<br>
-    Created by Shubham Rajwanshi • One level a day, and the board exam gets easy!<br><span id="visitor-count" style="font-weight:700;color:#5b3df0"></span>
+    Created by <b>Shubham Rajwanshi</b> • LearnWithGame — Class 12 UP Board, saare subject, game style mein<br>
+    <span id="visitor-count" style="font-weight:700;color:#5b3df0"></span>
   </footer>
-
 </div>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}</script>
-
 <script>
 (function(){try{
 var counted=sessionStorage.getItem('lwg-counted');
