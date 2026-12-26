@@ -242,6 +242,41 @@ body.zoom-init .lvl-row{opacity:0;transform:scale(.92) translateY(20px);transiti
 body.zoom-init .lvl-row.inview{opacity:1;transform:scale(1) translateY(0)}
 @media(prefers-reduced-motion:reduce){body.zoom-init .lvl-row{opacity:1;transform:none;transition:none}}
 </style>
+
+<style id="unified-apps">
+:root{--tint1:#eef2ff;--tint2:#e0e7ff;--accent:#4f46e5;--orange:#4f46e5}
+body{background:radial-gradient(700px 420px at 85% -5%,#e0e7ff,transparent 60%),radial-gradient(600px 400px at -10% 30%,#e0e7ff,transparent 55%),linear-gradient(180deg,#eef2ff,#fffaf3 55%,#eef2ff)!important}
+.hero,.panel,.card,.creator,.world,.unlock-rule{background:linear-gradient(135deg,rgba(255,255,255,.86),rgba(255,255,255,.55))!important;border:1px solid rgba(255,255,255,.95)!important;box-shadow:0 22px 48px rgba(60,40,20,.14),0 0 40px #e0e7ff,inset 0 1px 0 #fff!important;-webkit-backdrop-filter:blur(12px) saturate(1.3);backdrop-filter:blur(12px) saturate(1.3)}
+h1 em,.hero h1 em,.sec-head h2 em,.world b em{color:#4f46e5!important}
+.eyebrow,.lvl-label .lv{color:#4f46e5!important}
+.btn-orange,.creator a.alt{background:#4f46e5!important}
+.bar i{background:linear-gradient(90deg,#4f46e5,#4f46e5)!important}
+/* path BEHIND cards */
+.level-map{position:relative;isolation:isolate;background-image:none!important}
+.level-map::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 320' preserveAspectRatio='none'><g fill='none' stroke='%234f46e5' stroke-opacity='.55' stroke-width='1.7' stroke-linecap='round' stroke-dasharray='0.1 3.4'><path d='M82,-90 C45,-45 55,20 18,70'/><path d='M18,70 C55,115 45,180 82,230'/><path d='M82,230 C45,275 55,340 18,390'/></g></svg>");background-size:100% 320px;background-repeat:repeat-y;background-position:center 0}
+.lvl-row{position:relative;z-index:1}
+.lvl-label{position:relative;z-index:2;background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(255,255,255,.90))!important}
+.lvl-node{position:relative;z-index:3;background:linear-gradient(145deg,#4f46e5,#4f46e5)!important}
+.lvl-node.done{background:linear-gradient(145deg,#22c55e,#15803d)!important}
+.lvl-node.locked{background:linear-gradient(145deg,#94a3b8,#64748b)!important;display:flex;align-items:center;justify-content:center}
+.plock{width:34px;height:34px;filter:drop-shadow(0 3px 5px rgba(15,23,42,.45))}
+.plock-s{width:15px;height:15px;vertical-align:-2px;margin-right:5px}
+.world{width:auto!important;max-width:none!important;transform:none!important;margin:30px 0 4px!important;border-radius:26px!important}
+/* next level popup */
+#nextPopup{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,15,10,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#nextPopup.show{display:flex}
+.np-card{max-width:380px;width:100%;text-align:center;border-radius:32px;padding:34px 26px 28px;background:linear-gradient(150deg,rgba(255,255,255,.97),#eef2ff);border:2px solid #fff;box-shadow:0 34px 80px rgba(0,0,0,.35),0 0 60px #e0e7ff;animation:npPop .45s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes npPop{0%{transform:scale(.6) translateY(40px);opacity:0}100%{transform:scale(1) translateY(0);opacity:1}}
+.np-emoji{font-size:58px;animation:npBounce .7s ease-in-out infinite alternate}
+@keyframes npBounce{from{transform:translateY(0) scale(1)}to{transform:translateY(-10px) scale(1.08)}}
+.np-card h2{font-family:Georgia,serif;font-size:29px;margin:12px 0 6px;color:#140f0b}
+.np-card h2 em{color:#4f46e5;font-style:italic}
+.np-card p{color:#4f4438;font-weight:700;line-height:1.55;margin:0 0 22px}
+.np-play{display:block;width:100%;border:0;cursor:pointer;font:inherit;font-weight:900;font-size:18px;color:#fff;background:#4f46e5;border-radius:999px;padding:17px;box-shadow:0 16px 32px rgba(0,0,0,.25),0 5px 0 rgba(0,0,0,.3)}
+.np-play:active{transform:translateY(3px)}
+.np-later{display:block;width:100%;margin-top:11px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:15px;color:#4f4438;background:rgba(255,255,255,.8);border-radius:999px;padding:13px}
+@media(prefers-reduced-motion:reduce){.np-card,.np-emoji{animation:none}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -359,14 +394,14 @@ function renderChapters(){
     var node = document.createElement('button');
     node.type = 'button';
     node.className = 'lvl-node' + (cleared ? ' done' : (!unlocked ? ' locked' : (i === current ? ' current' : '')));
-    node.innerHTML = (!unlocked ? '🔒' : (i+1)) + (cleared ? '<span class="tick">✓</span>' : '');
+    node.innerHTML = (!unlocked ? '<svg class="plock" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="url(#plg)" stroke-width="2.6" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10.5" rx="3" fill="url(#plg)" stroke="#475569" stroke-width=".8"/><circle cx="12" cy="14.6" r="1.9" fill="#334155"/><rect x="11.2" y="15.4" width="1.6" height="2.8" rx=".8" fill="#334155"/></svg>' : (i+1)) + (cleared ? '<span class="tick">✓</span>' : '');
     node.setAttribute('aria-label', 'Level '+(i+1)+': '+ch.hi);
     var label = document.createElement('button');
     label.type = 'button';
     label.className = 'lvl-label' + (!unlocked ? ' locked' : '');
     label.innerHTML = '<span class="lv">Level '+(i+1)+'</span><h3>'+ch.hi+'</h3><div class="en">'+ch.en+'</div>'+
       '<div class="meta"><span><span class="stars">'+starText(typeof best==='number'?starsFor(best):0)+'</span> <span class="best">'+(typeof best==='number' ? 'Best: '+best+'/10' : '10 MCQ')+'</span></span>'+
-      (unlocked ? '<span class="go">Khelo →</span>' : '<span class="go lock">🔒 Locked</span>')+'</div>';
+      (unlocked ? '<span class="go">Khelo →</span>' : '<span class="go lock"><svg class="plock plock-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="10.5" rx="3" fill="#e2e8f0"/><circle cx="12" cy="14.6" r="1.9" fill="#475569"/><rect x="11.2" y="15.4" width="1.6" height="2.8" rx=".8" fill="#475569"/></svg>Locked</span>')+'</div>';
     var go = function(){
       if(!unlocked){ alert('Pehle pichhle level mein kam se kam 7/10 sahi jawab do bro! ⭐ 7 sahi = agla level khulega.'); return; }
       startQuiz(i);
@@ -439,6 +474,7 @@ $('q-next').onclick = function(){
 $('q-quit').onclick = function(){ renderChapters(); show('home-view'); };
 function finish(){
   var p = loadProgress();
+  var __prevBest = p[cur.ci]; var __nextWasOpen = (cur.ci+1 < CHAPTERS.length) && (typeof p[cur.ci+1]==='number' || (typeof isFirstInSection==='function' && isFirstInSection(cur.ci+1)));
   if(typeof p[cur.ci] !== 'number' || cur.score > p[cur.ci]){ p[cur.ci] = cur.score; saveProgress(p); }
   var ch = CHAPTERS[cur.ci], s = cur.score;
   $('r-chapter').textContent = 'Chapter '+(cur.ci+1)+': '+ch.hi;
@@ -468,6 +504,7 @@ function finish(){
   }
   var nb = $('r-next'); if(nb){ nb.classList.toggle('hidden', !(s>=7 && cur.ci < CHAPTERS.length-1)); }
   show('result-view');
+  if(s>=7 && (typeof __prevBest!=='number' || __prevBest<7) && cur.ci<CHAPTERS.length-1 && !__nextWasOpen && window.__showNextPopup){ setTimeout(function(){ window.__showNextPopup(cur.ci+1,function(){ startQuiz(cur.ci+1); }); },600); }
 }
 var _rn=$('r-next'); if(_rn){ _rn.onclick=function(){ startQuiz(cur.ci+1); }; }
 $('r-retry').onclick = function(){ startQuiz(cur.ci); };
@@ -551,5 +588,29 @@ if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleStri
   }catch(e){}
 })();
 </script>
+
+<div id="nextPopup" role="dialog" aria-modal="true" aria-labelledby="npTitle">
+ <div class="np-card">
+  <div class="np-emoji">🎉</div>
+  <h2 id="npTitle">Your Next Level Is <em>Open Now!</em></h2>
+  <p id="npText">7 sahi jawab — zabardast bro! Agla level khul gaya hai.</p>
+  <button class="np-play" id="npPlay" type="button">▶ Play Now</button>
+  <button class="np-later" id="npLater" type="button">Baad Mein</button>
+ </div>
+</div>
+<script>
+(function(){
+ var pop=document.getElementById('nextPopup'); if(!pop) return;
+ window.__showNextPopup=function(nextIdx,playFn){
+   var t=document.getElementById('npText');
+   if(t) t.textContent='7 sahi jawab — zabardast bro! Level '+(nextIdx+1)+' khul gaya hai.';
+   pop.classList.add('show');
+   document.getElementById('npPlay').onclick=function(){pop.classList.remove('show'); if(playFn)playFn();};
+   document.getElementById('npLater').onclick=function(){pop.classList.remove('show');};
+ };
+ pop.addEventListener('click',function(e){if(e.target===pop)pop.classList.remove('show');});
+})();
+</script>
+
 </body>
 </html>
