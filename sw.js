@@ -1,5 +1,5 @@
-var CACHE = 'learnwithgame-v9';
-var FILES = ['./', 'index.html', 'game.html', 'physics.html', 'chemistry.html', 'biology.html', 'hindi.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'dp.jpg'];
+var CACHE = 'learnwithgame-v10';
+var FILES = ['./', 'index.html', 'game.html', 'physics.html', 'chemistry.html', 'biology.html', 'hindi.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'dp.jpg', 'subject-english.png', 'subject-physics.png', 'subject-chemistry.png', 'subject-biology.png', 'subject-hindi.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
 });
