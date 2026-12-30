@@ -44,6 +44,35 @@ font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px}
 footer{text-align:center;color:#7a7194;font-size:14px;margin-top:30px}
 footer a{color:#5b3df0;text-decoration:none;font-weight:600}
 </style>
+
+<style id="fit-fix">
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
+.cbtns a,.btn,.notes-btn{white-space:normal!important;min-width:0;max-width:100%;line-height:1.25}
+@media(max-width:480px){
+ .cbtns{flex-direction:row;flex-wrap:nowrap;gap:7px}
+ .cbtns a{flex:1 1 0;padding:11px 4px;font-size:12.5px}
+ .btn{padding:12px 8px;font-size:13px;white-space:normal}
+ .notes-btn{font-size:14px;padding:13px 10px}
+ .scard{padding:16px 14px 18px}
+ .side-menu{width:min(320px,92vw)}
+ .acc-btn,.side-menu a{white-space:normal;overflow-wrap:break-word}
+}
+</style>
+<style id="uniform-btns">
+/* Uniform buttons: equal size, centered text, even gaps */
+.scard .cbtns{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:1fr!important;gap:8px!important;align-items:stretch!important;width:100%}
+.scard .cbtns a{flex:1 1 0!important;min-width:0!important;height:68px!important;min-height:68px!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;text-align:center!important;font-size:12.5px!important;font-weight:700!important;line-height:1.25!important;padding:8px 6px!important;border-radius:999px!important;white-space:normal!important}
+.scard .cbtns a .bic{font-size:13px;line-height:1;flex:0 0 auto}
+.scard .cbtns a svg{width:17px!important;height:17px!important;flex:0 0 auto}
+.scard .cbtns a span{text-align:center}
+.notes-btn{min-height:56px!important;height:56px!important;align-items:center!important;justify-content:center!important;text-align:center!important;border-radius:999px!important;padding:10px 14px!important}
+.acc-play{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px;min-width:76px;height:34px;box-sizing:border-box;padding:0 12px!important;border-radius:999px!important;text-align:center;white-space:nowrap}
+.m-foot a{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:36px;box-sizing:border-box;text-align:center}
+@media(max-width:480px){.scard .cbtns{gap:7px!important}.scard .cbtns a{height:66px!important;min-height:66px!important;font-size:12px!important;padding:7px 3px!important;gap:3px!important}.scard .cbtns a svg{width:16px!important;height:16px!important}}
+.btns{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:1fr!important;gap:8px!important;width:100%}.btns .btn{height:56px!important;min-height:56px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:8px 6px!important;font-size:13.5px!important;line-height:1.25!important;border-radius:999px!important;white-space:normal!important}
+</style>
 </head>
 <body>
 <div class="wrap">
