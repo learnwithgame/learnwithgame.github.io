@@ -291,9 +291,11 @@ body.menu-open .side-menu{transform:none}
 .m-ids a{padding:6px 12px}
 .acc-btn{padding:6px 0}
 .m-foot a{padding:7px 13px}
-
-
-
+/* Menu scroll fix v4 — 2026-12-30 user video: menu khula ho to sirf menu scroll ho, peeche ki website nahi */
+html.menu-open,body.menu-open{overflow:hidden!important;overscroll-behavior:none}
+body.menu-open{position:fixed;left:0;right:0;width:100%}
+.menu-overlay{touch-action:none;overscroll-behavior:contain}
+.side-menu{height:100vh;height:100dvh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-gutter:stable}
 </style>
 </head>
 <body>
@@ -476,14 +478,28 @@ if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleStri
 (function(){
   var btn=document.getElementById('menuBtn'),menu=document.getElementById('sideMenu'),
       overlay=document.getElementById('menuOverlay'),close=document.getElementById('menuClose');
+  var savedScrollY=0,isOpen=false;
   function set(open){
-    document.body.classList.toggle('menu-open',open);
+    if(open===isOpen)return;
+    isOpen=open;
+    if(open){
+      savedScrollY=window.scrollY||document.documentElement.scrollTop||0;
+      document.documentElement.classList.add('menu-open');
+      document.body.classList.add('menu-open');
+      document.body.style.top=(-savedScrollY)+'px';
+    }else{
+      document.documentElement.classList.remove('menu-open');
+      document.body.classList.remove('menu-open');
+      document.body.style.top='';
+      window.scrollTo(0,savedScrollY);
+    }
     btn.setAttribute('aria-expanded',open?'true':'false');
     btn.setAttribute('aria-label',open?'Menu band karo':'Menu kholo');
     menu.setAttribute('aria-hidden',open?'false':'true');
   }
   btn.addEventListener('click',function(){set(!document.body.classList.contains('menu-open'));});
   overlay.addEventListener('click',function(){set(false);});
+  overlay.addEventListener('touchmove',function(e){e.preventDefault();},{passive:false});
   close.addEventListener('click',function(){set(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
 
@@ -502,6 +518,11 @@ if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleStri
         item.classList.add('open');
         panel.style.maxHeight=panel.scrollHeight+'px';
         ab.setAttribute('aria-expanded','true');
+        setTimeout(function(){
+          var target=Math.max(0,item.offsetTop-12);
+          if(menu.scrollTo)menu.scrollTo({top:target,behavior:'smooth'});
+          else menu.scrollTop=target;
+        },320);
       }
     });
   });
