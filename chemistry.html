@@ -384,8 +384,7 @@ body.zoom-init .lvl-row,body.zoom-init .lvl-row.inview{opacity:1!important;trans
 
   <footer>
     <b>LearnWithGame</b> — Chemistry bhi, game style mein<br>
-    Created by Shubham Rajwanshi • <a href="https://learnwithgame.github.io/">Home</a> • <a href="https://learnwithgame.github.io/game.html">English Game</a> • <a href="https://learnwithgame.github.io/physics.html">Physics Quiz</a> • <a href="https://learnwithgame.github.io/biology.html">Biology Quiz</a> • <a href="https://learnwithgame.github.io/hindi.html">Hindi Quiz</a><br>
-    <span id="visitor-count" style="font-weight:700;color:#0f766e"></span>
+    Created by Shubham Rajwanshi • <a href="https://learnwithgame.github.io/">Home</a> • <a href="https://learnwithgame.github.io/game.html">English Game</a> • <a href="https://learnwithgame.github.io/physics.html">Physics Quiz</a> • <a href="https://learnwithgame.github.io/biology.html">Biology Quiz</a> • <a href="https://learnwithgame.github.io/hindi.html">Hindi Quiz</a>
   </footer>
 </div>
 
@@ -549,18 +548,6 @@ $('r-retry').onclick = function(){ startQuiz(cur.ci); };
 $('r-home').onclick = function(){ renderChapters(); show('home-view'); };
 renderChapters();
 </script>
-<script>
-(function(){try{
-var counted=sessionStorage.getItem('lwg-counted');
-var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
-fetch(url).then(function(r){return r.json()}).then(function(d){
-sessionStorage.setItem('lwg-counted','1');
-var el=document.getElementById('visitor-count');
-if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
-}).catch(function(){});
-}catch(e){}})();
-</script>
-
 <div id="followGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
   <div class="gate-card">
     <img class="gate-logo" src="icon-512.png" alt="LearnWithGame logo">

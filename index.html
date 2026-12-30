@@ -403,8 +403,7 @@ body.menu-open{position:fixed;left:0;right:0;width:100%}
 
   <footer>
     Created by <b>Shubham Rajwanshi</b> • LearnWithGame — Class 12 UP Board, saare subject, game style mein<br>
-    <a href="about.html">About</a> • <a href="contact.html">Contact</a> • <a href="privacy.html">Privacy Policy</a><br>
-    <span id="visitor-count" style="font-weight:700;color:var(--orange)"></span>
+    <a href="about.html">About</a> • <a href="contact.html">Contact</a> • <a href="privacy.html">Privacy Policy</a>
   </footer>
 </div>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}</script>
@@ -420,18 +419,6 @@ body.menu-open{position:fixed;left:0;right:0;width:100%}
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
-<script>
-(function(){try{
-var counted=sessionStorage.getItem('lwg-counted');
-var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/learnwithgame-github-io/visits';
-fetch(url).then(function(r){return r.json()}).then(function(d){
-sessionStorage.setItem('lwg-counted','1');
-var el=document.getElementById('visitor-count');
-if(el&&d&&typeof d.value==='number'){el.textContent='👀 '+d.value.toLocaleString('en-IN')+' visits';}
-}).catch(function(){});
-}catch(e){}})();
-</script>
-
 <div class="menu-overlay" id="menuOverlay"></div>
 <aside class="side-menu" id="sideMenu" aria-label="Website menu" aria-hidden="true">
   <div class="m-top">
