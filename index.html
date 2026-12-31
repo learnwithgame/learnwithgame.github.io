@@ -344,7 +344,49 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
 @media(max-width:480px){.scard .cbtns{gap:7px!important}.scard .cbtns a{height:66px!important;min-height:66px!important;font-size:12px!important;padding:7px 3px!important;gap:3px!important}.scard .cbtns a svg{width:16px!important;height:16px!important}}
 .btns{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:1fr!important;gap:8px!important;width:100%}.btns .btn{height:56px!important;min-height:56px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:8px 6px!important;font-size:13.5px!important;line-height:1.25!important;border-radius:999px!important;white-space:normal!important}
 </style>
-</head>
+<style id="design-system-7kw">
+/* 1 DESIGN SYSTEM tokens | 2 EIGHT-POINT GRID | 3 TYPE SCALE | 4 60-30-10 */
+:root{--c60:#faf6f0;--c30:#2a1d12;--c10:#e85d04;--c10b:#f48c06;--ink:#1a1512;--muted:#5d4c3a;
+--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;
+--t-display:clamp(48px,13vw,80px);--t-h2:clamp(32px,8vw,44px);--t-h3:24px;--t-body:16px;--t-label:12px;
+--r-card:24px;--r-pill:999px;--bg1:#241610;--bg2:#3a2113;--glow:.55}
+body{background:radial-gradient(720px 480px at 88% -80px,rgba(244,140,6,var(--glow)),transparent 62%),linear-gradient(180deg,var(--bg1),var(--bg2) 520px,var(--c60) 1400px)}
+.wrap{padding:0 var(--s2) var(--s6)}
+h1{font-size:var(--t-display);line-height:1.02;letter-spacing:-.01em}
+.sec-head h2{font-size:var(--t-h2)} .scard h3{font-size:var(--t-h3)}
+.hero .desc,.panel p{font-size:var(--t-body);line-height:1.6}
+.eyebrow{font-size:var(--t-label);letter-spacing:.24em}
+.hero{margin-top:var(--s2);padding:var(--s4) var(--s3);border-radius:32px;position:relative;overflow:hidden}
+.nav{margin-top:var(--s2);padding:var(--s2)}
+.trust{margin-top:var(--s3);padding:var(--s3);gap:var(--s2)}
+.sec-head{margin:var(--s8) 0 var(--s3)}
+.cards{gap:var(--s3)} .scard{padding:var(--s3);border-radius:var(--r-card)}
+.panel{padding:var(--s4);margin-top:var(--s3)} .banner{margin-top:var(--s8);padding:var(--s5)}
+.btns{gap:var(--s2);margin-top:var(--s3)} .chips{gap:var(--s2);margin-top:var(--s3)}
+/* 5 THREE.JS HERO canvas */
+#hero3d{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+/* 7 MICRO INTERACTIONS */
+a,button{transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s ease,background .18s ease}
+a:active,button:active{transform:scale(.96)}
+.ripple-host{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;background:rgba(232,93,4,.35);transform:scale(0);pointer-events:none;animation:rip .55s ease-out forwards}
+@keyframes rip{to{transform:scale(3.2);opacity:0}}
+.scard{transition:transform .3s ease,box-shadow .3s ease}
+@media(max-width:680px){h1{font-size:44px}.hero{padding:24px 24px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+<style id="id-pills-fix">
+.id-pills{display:flex;flex-direction:column;gap:12px;margin-top:24px;width:100%;max-width:420px}
+.id-pill{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;box-sizing:border-box;padding:14px 18px;border-radius:999px;text-decoration:none;text-align:center;overflow:hidden}
+.id-pill-black{background:#14100d;color:#fff;border:1px solid #14100d;box-shadow:0 12px 26px rgba(20,16,13,.28)}
+.id-pill-white{background:#fff;color:#14100d;border:1.5px solid #14100d;box-shadow:0 10px 22px rgba(150,84,20,.16)}
+.id-pill .ig-logo{flex:0 0 auto}
+.id-text{display:flex;flex-direction:column;align-items:center;min-width:0;line-height:1.25}
+.id-text small{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.id-text b{font-size:16px;font-weight:800;white-space:nowrap}
+@media(max-width:480px){.id-text b{font-size:15px}.id-pill{padding:13px 14px;gap:10px}}
+.links a{max-width:100%;overflow-wrap:anywhere;text-align:center}
+</style></head>
 <body>
 <div class="wrap">
   <nav class="nav">
@@ -392,11 +434,11 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
 
   <div class="sec-head reveal" id="subjects"><h2>Play by <em>Subject</em></h2><span>Play online or download the APK</span></div>
   <div class="cards">
-    <section class="scard reveal"><img src="subject-english.png" alt="English — book, E and game controller"><div class="cinfo"><h3>English</h3><p class="count">24 Levels • Important Questions</p><p class="sub">Flamingo, Poetry, Vistas and Grammar — level by level, the first level of every category is open.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/english-1.jpg" alt="English handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/english-2.jpg" alt="English handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/english-3.jpg" alt="English handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="game.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
-    <section class="scard reveal"><img src="subject-physics.png" alt="Physics — chamakta atom"><div class="cinfo"><h3>Physics</h3><p class="count">14 Chapters • Important Questions</p><p class="sub">All chapters, board-pattern important MCQs with easy explanation. All open.</p></div><div class="notes-strip"><a href="physics.html#notes" target="_blank" rel="noopener"><img src="https://learnwithgame.github.io/notes-samples/physics-1.jpg" alt="Physics handwritten notes sample page 1" loading="lazy"></a><a href="physics.html#notes" target="_blank" rel="noopener"><img src="https://learnwithgame.github.io/notes-samples/physics-2.jpg" alt="Physics handwritten notes sample page 2" loading="lazy"></a><a href="physics.html#notes" target="_blank" rel="noopener"><img src="https://learnwithgame.github.io/notes-samples/physics-3.jpg" alt="Physics handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="physics.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-physics.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="physics.html#notes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
-    <section class="scard reveal"><img src="subject-chemistry.png" alt="Chemistry — ubalta flask"><div class="cinfo"><h3>Chemistry</h3><p class="count">11 Chapters • Important Questions</p><p class="sub">Numericals, named reactions and important concepts, with easy explanation.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/chemistry-1.jpg" alt="Chemistry handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/chemistry-2.jpg" alt="Chemistry handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/chemistry-3.jpg" alt="Chemistry handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="chemistry.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-chemistry.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
-    <section class="scard reveal"><img src="subject-biology.png" alt="Biology — DNA and leaf"><div class="cinfo"><h3>Biology</h3><p class="count">13 Chapters • Important Questions</p><p class="sub">Board and NEET important MCQs, diagram questions explained in words.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/biology-1.jpg" alt="Biology handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/biology-2.jpg" alt="Biology handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/biology-3.jpg" alt="Biology handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="biology.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-biology.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
-    <section class="scard reveal"><img src="subject-hindi.png" alt="Samanya Hindi — open book"><div class="cinfo"><h3>Samanya Hindi</h3><p class="count">16 Chapters • Important Questions</p><p class="sub">Real UP Board chapters including Dhruv Yatra, Panchlight, Laati and Bahadur. Free handwritten notes included.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/hindi-1.jpg" alt="Hindi handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/hindi-2.jpg" alt="Hindi handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="https://learnwithgame.github.io/notes-samples/hindi-3.jpg" alt="Hindi handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="hindi.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-hindi.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
+    <section class="scard reveal"><img src="subject-english.png" alt="English — book, E and game controller"><div class="cinfo"><h3>English</h3><p class="count">24 Levels • Important Questions</p><p class="sub">Flamingo, Poetry, Vistas and Grammar — level by level, the first level of every category is open.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="notes-samples/english-1.jpg" alt="English handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="notes-samples/english-2.jpg" alt="English handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><img src="notes-samples/english-3.jpg" alt="English handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="game.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/english-handwritten-notes.pdf&title=English%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
+    <section class="scard reveal"><img src="subject-physics.png" alt="Physics — chamakta atom"><div class="cinfo"><h3>Physics</h3><p class="count">14 Chapters • Important Questions</p><p class="sub">All chapters, board-pattern important MCQs with easy explanation. All open.</p></div><div class="notes-strip"><a href="physics.html#notes" target="_blank" rel="noopener"><img src="notes-samples/physics-1.jpg" alt="Physics handwritten notes sample page 1" loading="lazy"></a><a href="physics.html#notes" target="_blank" rel="noopener"><img src="notes-samples/physics-2.jpg" alt="Physics handwritten notes sample page 2" loading="lazy"></a><a href="physics.html#notes" target="_blank" rel="noopener"><img src="notes-samples/physics-3.jpg" alt="Physics handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="physics.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-physics.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="physics.html#notes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
+    <section class="scard reveal"><img src="subject-chemistry.png" alt="Chemistry — ubalta flask"><div class="cinfo"><h3>Chemistry</h3><p class="count">11 Chapters • Important Questions</p><p class="sub">Numericals, named reactions and important concepts, with easy explanation.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="notes-samples/chemistry-1.jpg" alt="Chemistry handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="notes-samples/chemistry-2.jpg" alt="Chemistry handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><img src="notes-samples/chemistry-3.jpg" alt="Chemistry handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="chemistry.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-chemistry.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/chemistry-handwritten-notes.pdf&title=Chemistry%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
+    <section class="scard reveal"><img src="subject-biology.png" alt="Biology — DNA and leaf"><div class="cinfo"><h3>Biology</h3><p class="count">13 Chapters • Important Questions</p><p class="sub">Board and NEET important MCQs, diagram questions explained in words.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="notes-samples/biology-1.jpg" alt="Biology handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="notes-samples/biology-2.jpg" alt="Biology handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><img src="notes-samples/biology-3.jpg" alt="Biology handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="biology.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-biology.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/biology-handwritten-notes.pdf&title=Biology%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
+    <section class="scard reveal"><img src="subject-hindi.png" alt="Samanya Hindi — open book"><div class="cinfo"><h3>Samanya Hindi</h3><p class="count">16 Chapters • Important Questions</p><p class="sub">Real UP Board chapters including Dhruv Yatra, Panchlight, Laati and Bahadur. Free handwritten notes included.</p></div><div class="notes-strip"><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="notes-samples/hindi-1.jpg" alt="Hindi handwritten notes sample page 1" loading="lazy"></a><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="notes-samples/hindi-2.jpg" alt="Hindi handwritten notes sample page 2" loading="lazy"></a><a href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><img src="notes-samples/hindi-3.jpg" alt="Hindi handwritten notes sample page 3" loading="lazy"></a></div><div class="cbtns"><a class="play" href="hindi.html"><span class="bic">▶</span><span>Play<br>Online</span></a><a class="dl" href="learnwithgame-hindi.apk" download><span class="bic">⬇</span><span>Download<br>APK</span></a><a class="notes-link" href="viewer.html?file=notes/hindi-handwritten-notes.pdf&title=Hindi%20Handwritten%20Notes"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Handwritten<br>Notes</span></a></div></section>
   </div>
 
   <section class="panel reveal" id="install">
@@ -425,9 +467,9 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
       <div class="eyebrow">Join Us on Instagram</div>
       <h2>Follow Both IDs<em></em></h2>
       <p>Daily board tips and new chapter updates on the study ID, and Shubham's own journey on the creator ID. Follow both so you miss nothing.</p>
-      <div class="btns">
-        <a class="btn btn-black" href="https://www.instagram.com/learnwithgame.github.io/" target="_blank" rel="noopener">Study ID @learnwithgame.github.io</a>
-        <a class="btn btn-outline" href="https://www.instagram.com/shubham.rajwanshi_/" target="_blank" rel="noopener">Creator @shubham.rajwanshi_</a>
+      <div class="id-pills">
+        <a class="id-pill id-pill-black" href="https://www.instagram.com/learnwithgame.github.io/" target="_blank" rel="noopener"><svg class="ig-logo" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span class="id-text"><small>Study ID</small><b>@learnwithgame.github.io</b></span></a>
+        <a class="id-pill id-pill-white" href="https://www.instagram.com/shubham.rajwanshi_/" target="_blank" rel="noopener"><svg class="ig-logo" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span class="id-text"><small>Creator</small><b>@shubham.rajwanshi_</b></span></a>
       </div>
     </div>
     <div class="banner-visual">
@@ -453,7 +495,7 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
     <a href="about.html">About</a> • <a href="contact.html">Contact</a> • <a href="privacy.html">Privacy Policy</a>
   </footer>
 </div>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 <script>
 (function(){
   var els=document.querySelectorAll('.reveal');
@@ -563,5 +605,69 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
   if(location.hash==='#menu')set(true);
 })();
 </script>
-</body>
+<script src="lib/gsap.min.js"></script><script src="lib/ScrollTrigger.min.js"></script>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script>
+(function(){
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 6 GSAP ScrollTrigger: night -> morning */
+if(window.gsap&&window.ScrollTrigger&&!reduced){gsap.registerPlugin(ScrollTrigger);
+ gsap.to(document.documentElement,{'--bg1':'#fdf3e6','--bg2':'#faf6f0','--glow':.28,ease:'none',
+  scrollTrigger:{trigger:document.body,start:'top top',end:'+=1200',scrub:1}});
+ gsap.utils.toArray('.scard,.panel,.step').forEach(function(el,i){
+  gsap.from(el,{y:40,opacity:0,duration:.7,ease:'power3.out',
+   scrollTrigger:{trigger:el,start:'top 92%'}});});
+}
+/* 7 micro: ripple on every tap */
+document.querySelectorAll('a,button').forEach(function(el){
+ el.classList.add('ripple-host');
+ el.addEventListener('pointerdown',function(e){if(reduced)return;
+  var r=el.getBoundingClientRect(),s=Math.max(r.width,r.height);
+  var d=document.createElement('span');d.className='ripple';
+  d.style.width=d.style.height=s+'px';
+  d.style.left=(e.clientX-r.left-s/2)+'px';d.style.top=(e.clientY-r.top-s/2)+'px';
+  el.appendChild(d);setTimeout(function(){d.remove()},600);});
+});
+})();
+</script>
+<script type="module">
+/* 5 THREE.JS HERO: 5 subject cards float, follow cursor/touch; light + fallback */
+try{
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches) throw 0;
+ const THREE=await import('three');
+ const hero=document.querySelector('.hero');
+ const cv=document.createElement('canvas');cv.id='hero3d';hero.append(cv);
+ const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:false,powerPreference:'low-power'});
+ ren.setPixelRatio(Math.min(devicePixelRatio,1.5));
+ const sc=new THREE.Scene();
+ const cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.z=14;
+ sc.add(new THREE.AmbientLight(0xfff2e0,.95));
+ const dl=new THREE.DirectionalLight(0xffb36b,1.6);dl.position.set(4,6,6);sc.add(dl);
+ const cols=[0xe85d04,0xf48c06,0x2a9d8f,0x6a994e,0xbc4749];
+ const cards=[];
+ cols.forEach((c,i)=>{
+   const m=new THREE.Mesh(new THREE.BoxGeometry(1.05,1.45,.1),
+     new THREE.MeshStandardMaterial({color:c,roughness:.35,metalness:.08,transparent:true,opacity:.38}));
+   const a=i/5*Math.PI*2;
+   m.position.set(Math.cos(a)*6.4,Math.sin(a)*3.8+1.2,-2.5-Math.abs(Math.sin(a)));
+   m.rotation.set(.15,a*.35,.1);sc.add(m);cards.push(m);});
+ let tx=0,ty=0,cx=0,cy=0,run=true;
+ const move=e=>{const r=hero.getBoundingClientRect();
+   const p=e.touches?e.touches[0]:e;
+   tx=((p.clientX-r.left)/r.width-.5)*2;ty=((p.clientY-r.top)/r.height-.5)*2;};
+ hero.addEventListener('pointermove',move,{passive:true});
+ hero.addEventListener('touchmove',move,{passive:true});
+ new IntersectionObserver(en=>run=en[0].isIntersecting).observe(hero);
+ function size(){const r=hero.getBoundingClientRect();
+   ren.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix();}
+ size();addEventListener('resize',size);
+ const t0=performance.now();
+ (function loop(now){requestAnimationFrame(loop);if(!run)return;
+   const t=(now-t0)/1000;cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;
+   cards.forEach((m,i)=>{m.position.y+=Math.sin(t*1.4+i*1.3)*.0035;
+     m.rotation.y+=.004;m.rotation.x=.15+cy*.25;});
+   cam.position.x=cx*1.6;cam.position.y=-cy*1.1;cam.lookAt(0,0,0);
+   ren.render(sc,cam);})(t0);
+}catch(e){/* WebGL fail: hero stays as-is, no break */}
+</script></body>
 </html>
