@@ -39,7 +39,6 @@ a{color:inherit}
 .nav .logo img{width:40px;height:40px;border-radius:12px;flex:0 0 40px}
 .nav .brand{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:700;letter-spacing:.2px;color:#140f0b;white-space:nowrap}
 .nav .brand i{color:var(--orange);font-style:italic}
-.nav .brand-logo{display:block;width:232px;height:auto;flex:0 1 auto;min-width:0}
 .nav .links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .nav .links a{text-decoration:none;font-size:14px;font-weight:700;color:#241b12;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.9)}
 .nav .links a:hover{color:var(--orange)}
@@ -131,8 +130,6 @@ footer a{color:#3d342c;font-weight:700;text-decoration:none}
  .nav{padding:12px 14px;border-radius:22px;gap:10px}
  .nav .logo img{width:34px;height:34px;flex-basis:34px}
  .nav .brand{font-size:21px}
- .nav .logo{gap:8px}
- .nav .brand-logo{width:218px}
  .nav .links{margin-left:0;width:100%;gap:7px}
  .nav .links a{font-size:13px;padding:8px 12px}
  .nav .links a.cta{padding:9px 16px}
@@ -371,7 +368,7 @@ h1,h2,h3,p,li,a,button,span,b,small,div{overflow-wrap:break-word}
 <body>
 <div class="wrap">
   <nav class="nav">
-    <a class="logo" href="./"><img src="icon-192.png" alt="LearnWithGame logo"><svg class="brand-logo" viewBox="0 0 272 56" role="img" aria-label="LearnWithGame" xmlns="http://www.w3.org/2000/svg"><path d="M154 14C166 8 184 8 202 8C220 8 238 8 250 14C259 19 262 29 258 38C254 46 246 47 239 43C231 39 218 41 202 41C186 41 173 39 165 43C158 47 150 46 146 38C142 29 145 19 154 14Z" fill="rgba(255,255,255,.38)" stroke="#140f0b" stroke-width="2.6" stroke-linejoin="round"/><text x="2" y="33" font-family="Georgia,'Times New Roman',serif" font-size="32" font-weight="600" letter-spacing="-.4"><tspan fill="#140f0b">LearnWith</tspan><tspan dx="4" fill="#e85d04">G</tspan><tspan fill="#140f0b">ame</tspan></text><g fill="#f48c06"><circle cx="245" cy="17" r="2.5"/><circle cx="251" cy="14" r="2.7"/><circle cx="253" cy="21" r="2.5"/><circle cx="247" cy="24" r="2.3"/><circle cx="255" cy="42" r="4.2"/></g></svg></a>
+    <a class="logo" href="./"><img src="icon-192.png" alt="LearnWithGame logo"><span class="brand">Learn<i>With</i>Game</span></a>
 <button class="burger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
       <span></span><span></span><span></span>
     </button>
